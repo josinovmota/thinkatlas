@@ -48,3 +48,10 @@
 - What does it do: Make the code more readable
 - Write a code that use it: [python_expressions](exercises\fluent-python-chapter-2\main.ipynb)
 
+## 2026/12/03 - Quinta-feira
+
+### Mapping and their special methods
+
+- Why am I studying this: Storing data in their best place is the challenge of the century. You should always worry about their size, how to access them and things like that. Mapping come with some solutions to store data ( not the biggest solutions like data warehouses ), but you should gain some time by using the right way to store them
+- What does it do: Create new ways to solve common problems when we're trying to store data
+- Write a code that use it: [python_mapping](exercises\fluent-python-chapter-3\main.ipynb)
